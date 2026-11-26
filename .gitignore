@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+output/
+*.log
+*.pyc
+feed.json
+config.local.json

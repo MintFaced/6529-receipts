@@ -1,0 +1,26 @@
+{
+  "node_name": "NETWORKED NODE",
+  "first_day": 20765,
+  "timezone": "UTC",
+  "place": [],
+  "location": null,
+  "map": "world",
+  "coords": "",
+  "footer": "RECEIPT BY THE LINE · THELINE.WTF",
+  "data_dir": "C:\\ProgramData\\6529-validator",
+  "show_key": false,
+  "show_account": false,
+  "max_per_run": 3,
+  "feed_after": 4,
+  "printer": {
+    "type": "win32raw",
+    "name": "ValidatorReceipt",
+    "profile": "TM-T88III",
+    "image_impl": "bitImageRaster",
+    "fragment_height": 256
+  },
+  "feed_port": 8529,
+  "feed_peers": [],
+  "feed_show_own": false,
+  "feed_share_location": false
+}
