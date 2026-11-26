@@ -5,3 +5,5 @@ output/
 *.pyc
 feed.json
 config.local.json
+secrets/
+lights.json

@@ -92,6 +92,10 @@ Any 80 mm ESC/POS thermal printer works. This kit was tested on a Sewoo SLK-TE25
 
    It prints each day once, after your key has signed and the certificate has formed.
 
+## Lights (optional)
+
+A Tapo light strip can answer the network: red when your node makes a block, mustard when it signs, magenta when a Memes card sells. See `LIGHTS.md`.
+
 ## 4. The page on Ethereum
 
 `page.html` is one self-contained file, about 105 KB. It holds its own fonts, the world outline, and a snapshot of the network to show when no node can be reached.
@@ -130,6 +134,7 @@ When the 6529 chain opens to transactions, the same page can move there.
 - `receipt.py`: the printed roll.
 - `config.json`: your settings.
 - `install-serve.ps1`, `install-task.ps1`, `setup.ps1`: Windows background tasks and setup.
+- `lights.py`, `install-lights.ps1`, `requirements-lights.txt`, `LIGHTS.md`: the optional light controller.
 - `fonts/`: Libre Franklin and IBM Plex Mono (SIL Open Font License).
 - `assets/`: land outlines from Natural Earth (public domain).
 

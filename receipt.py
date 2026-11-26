@@ -61,9 +61,9 @@ DEFAULT_CONFIG = {
     "timezone": "UTC",                   # your local time zone, e.g. "Europe/Berlin"
     "node_name": "NETWORKED NODE",       # printed as the title; the last word goes on its own line
     "place": [],                         # e.g. ["HAWKE'S BAY", "NEW ZEALAND"]; up to 3 lines
-    "location": None,                    # {"lat": -39.6, "lon": 176.9}: puts your dot on the map (approximate is fine)
+    "location": None,                    # {"lat": 51.5, "lon": -0.1}: puts your dot on the map (approximate is fine)
     "map": "world",                      # world | nz | none
-    "coords": "",                        # optional text line, e.g. "39.6° S  176.9° E"
+    "coords": "",                        # optional text line, e.g. "51.5° N  0.1° W"
     "footer": "RECEIPT BY THE LINE · THELINE.WTF",
     "show_key": False,                   # print a short form of your node's key id
     "show_account": False,
